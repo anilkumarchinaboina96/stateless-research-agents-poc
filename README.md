@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # sla-poc: a miniature *Stateless Language Agents* harness
 
 A small, runnable proof of concept of the core idea in
@@ -117,3 +118,7 @@ sla_poc/llm.py   real-LLM Advisor / Workers / stateful baseline
 
 Toy task; scripted (non-LLM) agents; assumed token-cost model; 10 instances; the paper's strongest claims
 (assignments prevent duplicate feature work; focused contexts compound over 1B-token runs) are **not** reproduced here.
+=======
+# stateless-research-agents
+Proof of concept of Stateless Language Agents (arXiv 2610.07625): harness-owned state, stateless Advisor/Workers, token-metered comparison vs a stateful swarm. Scripted agents + optional LLM mode.
+>>>>>>> research/main
